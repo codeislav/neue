@@ -19,7 +19,18 @@ Settings are in Chrome's side panel, next to YouTube, and apply at once in every
 
 <a id="whats-new"></a>
 
-## What's new in 1.3.3
+## What's new in 1.3.4
+
+### 1.3.4: search results and your own hotkeys
+
+- **Search results in Neue's glass style, with YouTube's own video size:** cards with rounded frames; the list and the filter chips start at the left edge of the search bar, with the side menu open or closed.
+- **A column beside the results on wide windows:** the channel or artist card and the Shorts stand on the right, the Shorts in two columns of tiles; on a narrower window the column folds back into the list, as in YouTube. For a game, YouTube's own panel on the right becomes a card too, and the Shorts stand under it.
+- **Every block of the results is a card:** posts, "Latest from…", "People also search for", channels among the videos (compact: the avatar on the left, then the name, handle and subscribers, two lines of the description and Subscribe under it, at any zoom) and a movie with its poster.
+- **Chips and Filters look like the home page's chips:** the same outline pills, with Filters right after the last chip.
+- **The Shorts tab of search** shows four Shorts per row, as wide as the results list, with no jump when you switch to it.
+- **The suggestions under the search bar** are as wide as the field, in the same glass style.
+- **Mixes and playlists from search open in the pop-up player,** with the playlist's list above the recommendations, as on YouTube's page: as tall as the player, and it stays put as you move between videos.
+- **Your own hotkeys:** on the More page of the settings, click a key and press the new one for the comments, saving, the full-screen pop-up, the recommendations, the chat and the window over everything; one button brings the defaults back.
 
 ### 1.3.3: pop-up player and video cards
 
@@ -106,7 +117,7 @@ Settings are in Chrome's side panel, next to YouTube, and apply at once in every
 
 ## Contents
 
-- [What's new in 1.3.3](#whats-new)
+- [What's new in 1.3.4](#whats-new)
 - [Fixed YouTube animations](#smooth)
 - [Header](#header)
 - [☰ menu](#menu)
@@ -196,7 +207,7 @@ Settings are in Chrome's side panel, next to YouTube, and apply at once in every
 - **Save (E):** the playlist card opens in the corner of the player, and the "Saved" notice appears there too.
 - **F** puts the pop-up player in full screen — the same player, only bigger.
 - **History:** videos watched in the player count in your YouTube history, and the card on the page gets the red bar of what you watched.
-- **Mixes and playlists** open in the player too; ↗ takes you to the mix with its queue.
+- **Mixes and playlists** open in the player too, from search results as well; ↗ takes you to the mix with its queue. A playlist's list stands above the recommendations, as on YouTube's page: as tall as the player, and it stays put as you move between videos.
 - **Closing:** ×, Esc, or a click outside the video (that last one can be turned off).
 
 ## Video page
@@ -238,7 +249,12 @@ Settings are in Chrome's side panel, next to YouTube, and apply at once in every
 
 - **Playlists, Watch later and Liked videos:** the playlist card starts at the page's edge next to the ☰ card instead of being pinned to the window's edge; cards and list start at the level of the first row.
 - **History** starts at the page's edge, with search and actions on the right, under the avatar.
-- **Search results** and filters start from the left edge of the search bar.
+- **Search results** are cards in Neue's glass style, with YouTube's own video size. The list and the filter chips start at the left edge of the search bar, with the side menu open or closed.
+- **A column beside the results** on wide windows: the channel or artist card and the Shorts, with the Shorts in two columns of tiles; on a narrower window it folds back into the list, as in YouTube. For a game, YouTube's own panel on the right becomes a card and the Shorts stand under it.
+- **Every block of the results is a card:** posts, "Latest from…", "People also search for", channels among the videos (compact: the avatar on the left, then the name, handle and subscribers, two lines of the description and Subscribe under it, at any zoom) and a movie with its poster.
+- **Chips and Filters** look like the home page's chips, with Filters right after the last chip.
+- **The Shorts tab** shows four Shorts per row, as wide as the results list.
+- **Suggestions** under the search bar are as wide as the field, in the same glass style.
 
 ## Theme and glass
 
@@ -286,7 +302,7 @@ The extension's button opens the settings in Chrome's side panel, next to YouTub
 | | Blur under the glass | 0–40 px | 20 px |
 | | "Welcome" button | on / off | on |
 
-The **More** page has the hotkeys, export of all settings to a JSON file, import from a file and "Reset all".
+The **More** page has the hotkeys (six of them can be reassigned), export of all settings to a JSON file, import from a file and "Reset all".
 
 ## Hotkeys
 
@@ -301,6 +317,8 @@ The **More** page has the hotkeys, export of all settings to a JSON file, import
 | <kbd>P</kbd> | Pop-up player: a window over every tab and program |
 | <kbd>↑</kbd> <kbd>↓</kbd> | Previous and next Short (pop-up player and the Shorts page) |
 | <kbd>Esc</kbd> | Close the pop-up player |
+
+The keys <kbd>V</kbd>, <kbd>E</kbd>, <kbd>F</kbd>, <kbd>R</kbd>, <kbd>C</kbd> and <kbd>P</kbd> can be changed: on the **More** page of the settings, click a key, then press the new one (<kbd>Backspace</kbd> turns that hotkey off, the reset button brings the defaults back). Keys that YouTube's player uses for itself (space, <kbd>K</kbd> <kbd>J</kbd> <kbd>L</kbd> <kbd>M</kbd> <kbd>I</kbd> <kbd>T</kbd>, the arrows, digits and a few more) and keys another hotkey already has are refused. <kbd>Esc</kbd>, <kbd>↑</kbd> <kbd>↓</kbd> and the wheel stay as they are.
 
 ## Languages
 
