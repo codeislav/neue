@@ -1,6 +1,6 @@
 # Neue — Privacy Policy
 
-*Effective November 13, 2026*
+*Effective November 15, 2026*
 
 [Русская версия ниже](#ru)
 
@@ -10,7 +10,7 @@ Neue is a browser extension that changes the interface of the YouTube website (w
 
 The extension keeps only what it needs to work, in your browser:
 
-- **Your settings** (videos per row, which buttons to show, glass opacity and so on), in the browser's extension storage. If your browser syncs extension data between your devices (Chrome through your Google account, Firefox through your Firefox account, and so on), it syncs them as it does for other extensions; the developer has no access to them.
+- **Your settings** (videos per row, which buttons to show, glass opacity, which keys the hotkeys use and so on), in the browser's extension storage. If your browser syncs extension data between your devices (Chrome through your Google account, Firefox through your Firefox account, and so on), it syncs them as it does for other extensions; the developer has no access to them. The settings panel asks the browser which character a key makes on your keyboard layout (the browser's Keyboard Map API) only to show the name of a key you assign to a hotkey; that is not stored or sent anywhere.
 - **YouTube's interface language and theme** (light or dark), in the browser's extension storage, so the settings panel speaks the same language as YouTube and follows its theme.
 - **On www.youtube.com, in the site's local storage:**
   - the link to your own channel, together with the address of your account picture to tell which account it belongs to, for the "My channel" button;
@@ -29,7 +29,7 @@ The extension keeps only what it needs to work, in your browser:
 
 The extension connects only to YouTube, the site you are already on:
 
-- When you open a video in the pop-up player, it loads that video's YouTube page, with your YouTube cookies, as opening the page yourself would. For a Short it loads the Short's page. This shows the video's channel, the Subscribe, like and save buttons with your own state, and the video's chapters. To show a video's end screen and info cards, it asks YouTube's player service for that video's data once more, also with your YouTube cookies. When you open its comments, YouTube's own comments panel loads them from YouTube, as on the video's page. When you open a Short's track, it asks YouTube for more Shorts with that track as you scroll through them, with your YouTube cookies, as YouTube's own page does. When you open a video's side panel in the pop-up player (timeline, chapters or transcript), it asks YouTube for its content with a POST request to www.youtube.com/youtubei/v1/get_panel, using YouTube's own client context and your YouTube cookies, as YouTube's own page does.
+- When you open a video in the pop-up player, it loads that video's YouTube page, with your YouTube cookies, as opening the page yourself would. For a Short it loads the Short's page. For a mix or a playlist it loads the video's page together with its list, which shows the list beside the player. This shows the video's channel, the Subscribe, like and save buttons with your own state, and the video's chapters. To show a video's end screen and info cards, it asks YouTube's player service for that video's data once more, also with your YouTube cookies. When you open its comments, YouTube's own comments panel loads them from YouTube, as on the video's page. When you open a Short's track, it asks YouTube for more Shorts with that track as you scroll through them, with your YouTube cookies, as YouTube's own page does. When you open a video's side panel in the pop-up player (timeline, chapters or transcript), it asks YouTube for its content with a POST request to www.youtube.com/youtubei/v1/get_panel, using YouTube's own client context and your YouTube cookies, as YouTube's own page does.
 - When the pointer rests on a video on the home page or a channel page, or when you open it, it asks YouTube's oEmbed service (youtube.com/oembed) for the video's size, so that the pop-up player opens in the video's shape.
 - To find a channel's welcome video, it may load the channel's YouTube page without your cookies.
 - When you open a stream's chat in the pop-up player, it loads YouTube's own live chat page, with your YouTube cookies, as the watch page does.
@@ -72,7 +72,7 @@ Neue is an independent project and is not affiliated with or endorsed by YouTube
 
 # Neue — Политика конфиденциальности
 
-*Действует с 13 ноября 2026 года*
+*Действует с 15 ноября 2026 года*
 
 Neue — расширение для браузера, которое меняет интерфейс сайта YouTube (www.youtube.com) в вашем браузере. Оно не собирает, не продаёт и не передаёт ваши персональные данные. У него нет своих серверов, аналитики, рекламы и слежки.
 
@@ -80,7 +80,7 @@ Neue — расширение для браузера, которое меняе
 
 Расширение хранит в браузере только то, что нужно для работы:
 
-- **Ваши настройки** (видео в ряду, какие кнопки показывать, плотность стекла и т. д.) — в хранилище расширений браузера. Если браузер синхронизирует данные расширений между вашими устройствами (Chrome — через аккаунт Google, Firefox — через аккаунт Firefox и т. д.), он переносит и их, как настройки других расширений; у разработчика доступа к ним нет.
+- **Ваши настройки** (видео в ряду, какие кнопки показывать, плотность стекла, какие клавиши назначены горячим клавишам и т. д.) — в хранилище расширений браузера. Если браузер синхронизирует данные расширений между вашими устройствами (Chrome — через аккаунт Google, Firefox — через аккаунт Firefox и т. д.), он переносит и их, как настройки других расширений; у разработчика доступа к ним нет. Панель настроек спрашивает у браузера, какой символ даёт клавиша в вашей раскладке (Keyboard Map API браузера), только чтобы показать название клавиши, которую вы назначаете горячей; это нигде не хранится и никуда не отправляется.
 - **Язык интерфейса YouTube и его тема** (светлая или тёмная) — в хранилище расширений браузера, чтобы панель настроек говорила на том же языке, что и YouTube, и была в его теме.
 - **На www.youtube.com, в локальном хранилище сайта:**
   - ссылка на ваш канал вместе с адресом картинки аккаунта, чтобы понять, к какому аккаунту она относится, — для кнопки «Мой канал»;
@@ -99,7 +99,7 @@ Neue — расширение для браузера, которое меняе
 
 Расширение обращается только к YouTube — сайту, на котором вы и так находитесь:
 
-- Когда вы открываете видео во всплывающем плеере, оно загружает страницу этого видео на YouTube с вашими куками YouTube — так же, как если бы вы открыли её сами. Для Shorts оно загружает страницу этого Shorts. Так под видео появляются канал, кнопки «Подписаться», лайка и «Сохранить» в вашем состоянии, а на шкале — главы видео. Чтобы показать конечную заставку и подсказки видео, оно ещё раз запрашивает данные этого видео у сервиса плеера YouTube, тоже с вашими куками YouTube. Когда вы открываете комментарии, их загружает с YouTube собственная панель комментариев YouTube — так же, как на странице видео. Когда вы открываете трек Shorts, оно по мере прокрутки запрашивает у YouTube другие Shorts с этим треком, с вашими куками YouTube, — так же, как собственная страница YouTube. Когда вы открываете боковую панель видео во всплывающем плеере («Хронология», «Эпизоды» или «Расшифровка видео»), оно запрашивает её содержимое у YouTube POST-запросом к www.youtube.com/youtubei/v1/get_panel, с собственным клиентским контекстом YouTube и вашими куками YouTube, — так же, как собственная страница YouTube.
+- Когда вы открываете видео во всплывающем плеере, оно загружает страницу этого видео на YouTube с вашими куками YouTube — так же, как если бы вы открыли её сами. Для Shorts оно загружает страницу этого Shorts. Для микса или плейлиста оно загружает страницу видео вместе со списком, чтобы показать список рядом с плеером. Так под видео появляются канал, кнопки «Подписаться», лайка и «Сохранить» в вашем состоянии, а на шкале — главы видео. Чтобы показать конечную заставку и подсказки видео, оно ещё раз запрашивает данные этого видео у сервиса плеера YouTube, тоже с вашими куками YouTube. Когда вы открываете комментарии, их загружает с YouTube собственная панель комментариев YouTube — так же, как на странице видео. Когда вы открываете трек Shorts, оно по мере прокрутки запрашивает у YouTube другие Shorts с этим треком, с вашими куками YouTube, — так же, как собственная страница YouTube. Когда вы открываете боковую панель видео во всплывающем плеере («Хронология», «Эпизоды» или «Расшифровка видео»), оно запрашивает её содержимое у YouTube POST-запросом к www.youtube.com/youtubei/v1/get_panel, с собственным клиентским контекстом YouTube и вашими куками YouTube, — так же, как собственная страница YouTube.
 - Когда курсор задерживается на видео на главной или на странице канала или вы его открываете, оно спрашивает у сервиса oEmbed YouTube (youtube.com/oembed) размер видео, чтобы всплывающий плеер открылся в форме ролика.
 - Чтобы найти приветственное видео канала, оно может загрузить страницу канала на YouTube без ваших кук.
 - Когда вы открываете чат трансляции во всплывающем плеере, оно загружает страницу чата самого YouTube с вашими куками YouTube — так же, как страница видео.
